@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.44.0] - 2026-12-02
+
 ### Changed
 
 - Upgrade to CAPA v2.13.1 + fork changes
@@ -656,7 +658,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.0.1] - 2021-03-18
 
-[Unreleased]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.43.2...HEAD
+[Unreleased]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.44.0...HEAD
+[2.44.0]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.43.2...v2.44.0
 [2.43.2]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.43.1...v2.43.2
 [2.43.1]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.43.0...v2.43.1
 [2.43.0]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.42.0...v2.43.0
