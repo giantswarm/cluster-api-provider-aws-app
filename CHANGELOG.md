@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- EKS: Cherry-pick fix: stop deleting and recreating access entries without a username on every reconcile.
+
 ## [2.45.0] - 2026-12-09
 
 ### Added
