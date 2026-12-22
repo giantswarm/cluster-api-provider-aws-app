@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.45.2] - 2026-12-22
+
 ### Fixed
 
 - EKS: Don't update access entries that aren't `STANDARD`. EKS rejects that, so CAPA failed to reconcile clusters with an `EC2_LINUX` entry in their spec.
@@ -676,7 +678,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.0.1] - 2021-03-18
 
-[Unreleased]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.45.1...HEAD
+[Unreleased]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.45.2...HEAD
+[2.45.2]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.45.1...v2.45.2
 [2.45.1]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.45.0...v2.45.1
 [2.45.0]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.44.0...v2.45.0
 [2.44.0]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.43.2...v2.44.0
