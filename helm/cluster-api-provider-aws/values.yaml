@@ -16,7 +16,8 @@ name: cluster-api-provider-aws
 #   * Don't default spec.ignition when generating Ignition user data (https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/6352)
 #   * awsmachinetemplate: use cluster-scoped credentials for ec2 clients (https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/6282)
 #   * feat(eks): support multiple OIDC identity providers on AWSManagedControlPlane (https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/6339)
-tag: v2.13.1-gs-a7ded5544
+#   * Prevent EKS access entries delete+recreate cycle on reconciliation (https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/6007)
+tag: v2.13.1-gs-63ec4fb69
 
 registry:
   domain: gsoci.azurecr.io
