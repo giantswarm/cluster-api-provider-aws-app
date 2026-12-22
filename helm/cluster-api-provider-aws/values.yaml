@@ -19,7 +19,8 @@ name: cluster-api-provider-aws
 #   * Prevent EKS access entries delete+recreate cycle on reconciliation (https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/6007)
 #   * Don't update EKS access entries that aren't STANDARD (https://github.com/giantswarm/cluster-api-provider-aws/pull/671; no PR yet to fix this upstream)
 #   * Adopt existing EKS access entries listed in the spec (https://github.com/giantswarm/cluster-api-provider-aws/pull/672; upstream PR with a different approach: https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/6329)
-tag: v2.13.1-gs-39aaeac34
+#   * Wait for the EKS authentication mode instead of the UPDATING status (https://github.com/giantswarm/cluster-api-provider-aws/pull/673; no PR yet to fix this upstream)
+tag: v2.13.1-gs-505b96fbb
 
 registry:
   domain: gsoci.azurecr.io

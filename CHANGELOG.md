@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - EKS: Don't update access entries that aren't `STANDARD`. EKS rejects that, so CAPA failed to reconcile clusters with an `EC2_LINUX` entry in their spec.
 - EKS: Adopt existing access entries listed in the spec, like the one EKS creates for the cluster creator. CAPA failed to reconcile clusters with such an entry.
+- EKS: Don't block for 30 minutes after changing the authentication mode. The kubeconfig's token expired in the meantime.
 
 ## [2.45.1] - 2026-12-22
 
