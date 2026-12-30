@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Request assumed-role sessions of at least 30 minutes and renew them 20 minutes before they expire. The token in the kubeconfig of EKS clusters could stop working early, which led to `Unauthorized` errors.
+
 ## [2.45.2] - 2026-12-22
 
 ### Fixed
