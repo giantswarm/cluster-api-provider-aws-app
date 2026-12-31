@@ -20,7 +20,8 @@ name: cluster-api-provider-aws
 #   * Don't update EKS access entries that aren't STANDARD (https://github.com/giantswarm/cluster-api-provider-aws/pull/671; no PR yet to fix this upstream)
 #   * Adopt existing EKS access entries listed in the spec (https://github.com/giantswarm/cluster-api-provider-aws/pull/672; upstream PR with a different approach: https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/6329)
 #   * Wait for the EKS authentication mode instead of the UPDATING status (https://github.com/giantswarm/cluster-api-provider-aws/pull/673; no PR yet to fix this upstream)
-tag: v2.13.1-gs-505b96fbb
+#   * Keep assumed-role credentials valid longer than the EKS token (https://github.com/kubernetes-sigs/cluster-api-provider-aws/pull/6403)
+tag: v2.13.1-gs-4836f2bfd
 
 registry:
   domain: gsoci.azurecr.io
