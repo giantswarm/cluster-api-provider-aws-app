@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.45.3-rc.1] - 2026-12-31
+
 ### Fixed
 
 - Request assumed-role sessions of at least 30 minutes and renew them 20 minutes before they expire. The token in the kubeconfig of EKS clusters could stop working early, which led to `Unauthorized` errors.
@@ -682,7 +684,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.0.1] - 2021-03-18
 
-[Unreleased]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.45.2...HEAD
+[Unreleased]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.45.3-rc.1...HEAD
+[2.45.3-rc.1]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.45.2...v2.45.3-rc.1
 [2.45.2]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.45.1...v2.45.2
 [2.45.1]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.45.0...v2.45.1
 [2.45.0]: https://github.com/giantswarm/cluster-api-provider-aws-app/compare/v2.44.0...v2.45.0
